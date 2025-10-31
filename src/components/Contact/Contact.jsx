@@ -73,7 +73,7 @@ const Contact = () => {
                     <SplineObject />
                 </div>
 
-                <div className="w-full lg:w-1/2 bg-[#0d081f] p-6 rounded-lg shadow-lg border border-gray-700" data-aos="fade-left" data-aos-duration="1000">
+                <div className="w-full lg:w-1/2 bg-[#0d081f] p-6 rounded-lg shadow-lg border border-gray-700" data-aos="fade-up" data-aos-duration="1000">
                     <h3 className="text-xl font-semibold text-white text-center">
                         Connect With Me <span className="ml-1">🚀</span>
                     </h3>
