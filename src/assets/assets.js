@@ -1,6 +1,7 @@
 import Profile from "./images/Profile.jpg";
 import CounselDesk from "./images/CounselDesk Home.png";
 import ReadSphere from "./images/ReadSphere Home.png";
+import KernelChat from "./images/KernelChat_SS.png";
 import ManavRachna from "./images/Manav Rachna.jpg";
 import SilverOak from "./images/silver oak.png";
 import html from "./images/html.png";
@@ -150,7 +151,16 @@ export const projects = [
         webapp: "https://counsel-desk.vercel.app"
     },
     {
-        id: 1,
+        id: 2,
+        title: "KernelChat: Real-Time Secure Messaging App",
+        description: "KernelChat is a modern, real-time messaging platform engineered for seamless communication. Built on the MERN stack with Socket.io, it features instant message delivery, at-rest encryption for privacy, and robust media sharing via Cloudinary. The application offers a responsive dark-mode UI, global state management with Zustand, and secure authentication flows.",
+        image: KernelChat,
+        tags: ["React", "Node.js", "Socket.io", "MongoDB", "Express", "Tailwind CSS", "Zustand"],
+        github: "https://github.com/Aayush6377/KernelChat",
+        webapp: "https://kernel-chat-six.vercel.app" 
+    },
+    {
+        id: 2,
         title: "ReadSphere – Content Management System",
         description: "ReadSphere is a dynamic CMS platform that allows users to create, manage, and share blogs effortlessly. It features user authentication, post categorization, and a clean, EJS-powered interface for smooth content delivery. Built with the Node.js and Express backend, it provides robust CRUD functionality and MongoDB integration for efficient data handling.",
         image: ReadSphere,
