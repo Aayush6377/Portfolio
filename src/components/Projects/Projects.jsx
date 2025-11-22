@@ -153,24 +153,27 @@ const ProjectModal = ({ project, onClose }) => {
       onClick={onClose}
     >
       <motion.div
-        className="bg-gray-900 rounded-xl shadow-2xl lg:w-full w-[90%] max-w-3xl overflow-hidden relative"
+        // UPDATED: Added max-h-[90vh] and flex-col to manage layout
+        className="bg-gray-900 rounded-xl shadow-2xl lg:w-full w-[90%] max-w-3xl relative overflow-hidden flex flex-col max-h-[90vh]"
         variants={modalVariants}
         onClick={(e) => e.stopPropagation()} 
         role="dialog" 
         aria-modal="true" 
         aria-labelledby="modal-title" 
       >
-        <div className="flex justify-end p-4">
+        {/* UPDATED: Added shrink-0 so the header never shrinks when scrolling */}
+        <div className="flex justify-end p-4 shrink-0">
           <button
             onClick={onClose}
-            className="text-white text-3xl font-bold hover:text-purple-500"
+            className="text-white text-3xl font-bold hover:text-purple-500 transition-colors"
             aria-label="Close modal" 
           >
             <IoMdClose />
           </button>
         </div>
 
-        <div className="flex flex-col">
+        {/* UPDATED: Added overflow-y-auto to make only this section scrollable */}
+        <div className="flex flex-col overflow-y-auto custom-scrollbar">
           <div className="w-full flex justify-center bg-gray-900 px-4">
             <img
               src={project.image}
